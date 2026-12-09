@@ -22,7 +22,7 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "cryptography>=50.0.0,<51",
+  "cryptography>=50.0.0,<52",
   "lxml>=5.3,<7",
 ]
 
